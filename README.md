@@ -7,7 +7,7 @@ The application also demonstrates important Operating System concepts, including
 
 ## Features
 
-### 1. Process Management
+### 1. Process Management 
 - View running system processes.
 - Display Process ID (PID), process name, CPU usage, memory consumption, status, uptime, and username.
 - Start applications using their names or executable paths.
